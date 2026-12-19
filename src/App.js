@@ -19,10 +19,11 @@ import Preloader from "../src/components/Pre";
 import Projects from "./components/Projects/Projects";
 import Resume from "./components/Resume/ResumeNew";
 import ScrollToTop from "./components/ScrollToTop";
+import maintenanceImage from "./Assets/no_service_email_roboat.png";
 
 function App() {
   const [load, upadateLoad] = useState(true);
-  const maintenanceMode = false;
+  const maintenanceMode = true;
   useEffect(() => {
     const timer = setTimeout(() => {
       upadateLoad(false);
@@ -32,17 +33,29 @@ function App() {
   }, []);
 if (maintenanceMode) {
     return (
-      <div style={{
-        height: "100vh",
-        display: "flex",
-        justifyContent: "center",
-        alignItems: "center",
-        flexDirection: "column",
-        fontFamily: "Arial",
-         color: "white"
-      }}>
-        <h1>🚧 Website Under Maintenance</h1>
-        <p>We will be back soon.</p>
+      <div className="maintenance-container">
+        <div className="maintenance-content">
+          <img
+            src={maintenanceImage}
+            alt="Email service unavailable"
+            className="maintenance-image"
+          />
+          <h1>Website Under Maintenance</h1>
+          <p>Our website is temporarily unavailable due to personal reasons.</p>
+          {/* <p>We appreciate your patience and understanding.</p>
+          <p>We'll be back online soon. Thank you for your support!</p> */}
+          {/* <h1>Website Under Maintenance</h1> */}
+          {/* <p>We will be back soon.</p> */}
+          <p>
+            Send me an email at{" "}
+            <a
+              href="mailto:lahumisal402@gmail.com?subject=Portfolio%20Contact"
+              aria-label="Email lahumisal402@gmail.com"
+            >
+              lahumisal402@gmail.com
+            </a>
+          </p>
+        </div>
       </div>
     );
   }

@@ -36,3 +36,34 @@
     transform: rotate(360deg);
   }
 }
+
+.maintenance-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #0c0516;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.maintenance-content {
+  max-width: 600px;
+}
+
+.maintenance-image {
+  width: min(100%, 360px);
+  height: auto;
+  margin-bottom: 24px;
+}
+
+.maintenance-content p {
+  margin-bottom: 12px;
+}
+
+.maintenance-content a {
+  color: #c084f5;
+  font-weight: 600;
+}
